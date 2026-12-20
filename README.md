@@ -49,6 +49,7 @@ npm run dev
 ### Créditos especiais ao
 
 <a href="https://github.com/brolezebroleze">
+<img src="https://github.com/brolezebroleze" />
 </a>
 
 ### Pelas ideias de design e README
