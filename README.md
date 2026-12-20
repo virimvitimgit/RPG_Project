@@ -3,8 +3,9 @@
     <img src="logosite.png" alt="Logo" width="290">
   
 # 
-[Aula de Referencia](https://github.com/wellifabio/senai2026/tree/main/ds/turmas/1DES_B/2%C2%BA%20Semestre/02-lima/aula08) </br>
-Website destinado a venda de produtos relacionados a Xadrez, como exércitos(peças), tabuleiros e relógios para cronometro utilizando as ferramentas pré-estudadas no SENAI, como resulução da avaliação final do segundo semestre de 2026 
+Descrição:
+
+Website destinado a criação de fichas de RPG relacionadas a multiplas obras, mas inicialmnte com foco em um sistema próprio centrado no universo de Lord of Mysteries, como projeto para revisar os conhecimentos adquiridos nas aulas de desenvolvimento de sistemas no SENAI em 2026
 
 #
 
@@ -26,11 +27,11 @@ Website destinado a venda de produtos relacionados a Xadrez, como exércitos(pe�
 
 - Clone este repositório
 ```
-git clone https://github.com/brolezebroleze/chessplay_vps02_lima.git
+git clone https://github.com/virimvitimgit/RPG_Project
 ```
 - Abrir com o VsCode e em um terminal digitar os seguintes comandos
 ```
-npm init
+npm init -y
 npm install express cors mysql2 dotenv
 cd backend
 npm run dev
@@ -49,7 +50,7 @@ npm run dev
 ### Créditos especiais ao
 
 <a href="https://github.com/brolezebroleze">
-<img src="https://avatars.githubusercontent.com/u/272499072?v=4" width="100"/>
+<img src="https://avatars.githubusercontent.com/u/272499072?v=4" width="80"/>
 </a>
 
 ### Pelas ideias de design e README

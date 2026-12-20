@@ -3,14 +3,13 @@ const con = require("../config/db")
 const adicionar = async ({ nome, email, senha, cep }) => {
     try {
     const [resultado] = await con.query(
-        "INSERT INTO usuario VALUES (DEFAULT, ?, ?, ?, ?)",
-        [nome, email, senha, cep]
+        "INSERT INTO usuario VALUES (DEFAULT, ?, ?, ?)",
+        [nome, email, senha]
     )
     return {
         id: resultado.insertId,
         nome: nome,
-        email: email,
-        cep: cep
+        email: email
     }
 } catch (error) {
     console.error("Erro ao adicionar usuário:", error)
@@ -20,7 +19,7 @@ const adicionar = async ({ nome, email, senha, cep }) => {
 
 const listar = async () => {
     try {
-    const [resultado] = await con.query("SELECT id, nome, email, cep FROM usuario")
+    const [resultado] = await con.query("SELECT id, nome, email FROM usuario")
 
     return resultado
     } catch (error) {
@@ -47,7 +46,10 @@ const excluir = async (id) => {
     try {
         const [resultado] = await con.query("DELETE FROM usuario WHERE id = ?", [id])
 
-        return resultado
+        return {
+            id: id,
+            message: "Usuário excluído com sucesso"
+        }
     } catch (error) {
         console.error("Erro ao excluir o usuário:", error)
         alert("Erro ao excluir o usuário")
@@ -56,13 +58,12 @@ const excluir = async (id) => {
 
 const editar = async (dados, id) => {
     try {
-        const [resultado] = await con.query("UPDATE usuario SET nome = ?, email = ?, cep = ?, senha = ? WHERE id = ?", [dados.nome, dados.email, dados.cep, dados.senha, id])
+        const [resultado] = await con.query("UPDATE usuario SET nome = ?, email = ?, senha = ? WHERE id = ?", [dados.nome, dados.email, dados.senha, id])
         
         return {
             id: id,
             nome: dados.nome,
-            email: dados.email,
-            cep: dados.cep
+            email: dados.email
         }
     } catch (error) {
         console.error("Erro ao editar as informações do usuário:", error)

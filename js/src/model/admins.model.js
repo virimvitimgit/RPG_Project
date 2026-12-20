@@ -43,7 +43,11 @@ const buscar = async (nome) => {
 const excluir = async (id) => {
     try {
         const [resultado] = await con.query("DELETE FROM admins WHERE id = ?", [id])
-        return resultado
+        
+        return {
+            id: id,
+            message: "Administrador excluído com sucesso"
+        }
     } catch (error) {
         console.error("Erro ao excluir o administrador:", error)
         alert("Erro ao excluir o administrador")

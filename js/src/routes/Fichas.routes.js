@@ -1,7 +1,7 @@
 const express = require("express")
 const routes = express.Router()
 
-const {adicionar, listar, buscar, excluir, editar} = require("../controller/produtos.controller")
+const {adicionar, listar, buscar, excluir, editar} = require("../controller/Fichas.controller")
 
 routes.post("/adicionar", adicionar)
 
