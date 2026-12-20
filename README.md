@@ -1,6 +1,6 @@
 
 <div align="center">
-    <img src="logosite.png" alt="Logo" width="290">
+    <img src="logo.jpg" alt="Logo" width="290">
   
 # 
 Descrição:
